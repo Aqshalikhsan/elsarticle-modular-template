@@ -1,0 +1,65 @@
+%% ============================================================
+%% ELSEVIER (elsarticle) — MODULAR LaTeX TEMPLATE
+%% ------------------------------------------------------------
+%% Each part of the paper lives in its own file under sections/.
+%% Edit those files; this main file only wires them together.
+%% Build: run `latexmk -pdf main.tex` (recommended, handles the
+%%        BibTeX + repeat-compile steps automatically), or do it
+%%        by hand:
+%%          pdflatex main.tex
+%%          bibtex main
+%%          pdflatex main.tex
+%%          pdflatex main.tex
+%% ============================================================
+
+%% ---- Journal layout ----------------------------------------
+%% This is the TWO-COLUMN variant. Pick ONE \documentclass line
+%% depending on what the target journal asks for (see their
+%% "Guide for Authors"); all options below are 2-column.
+%\documentclass[final,1p,times,twocolumn]{elsarticle}
+\documentclass[final,3p,times,twocolumn]{elsarticle}
+%\documentclass[final,5p,times,twocolumn]{elsarticle}
+%% Need 1 column instead? Use the sibling `single-column/` folder.
+
+%% Add `review` for double line spacing during peer review, or
+%% `authoryear` if the journal uses author-year citations (then also
+%% switch \bibliographystyle below to elsarticle-harv):
+%\documentclass[authoryear,preprint,review,12pt]{elsarticle}
+
+%% ---- Core packages ----------------------------------------
+\usepackage{amssymb}                  % extra math symbols
+\usepackage{amsmath}                  % equation environments
+\usepackage{graphicx}                 % \includegraphics
+\usepackage{booktabs}                 % nicer table rules
+%\usepackage{lineno}                  % line numbers (uncomment + \linenumbers below)
+
+\graphicspath{{figures/}}             % put all figures in figures/
+
+%% ---- Citation style -----------------------------------------
+%% Match this to the \documentclass option chosen above:
+%%   numbered citations [1]      -> elsarticle-num       (default)
+%%   numbered + author names     -> elsarticle-num-names
+%%   author-year (Harvard)       -> elsarticle-harv  (needs `authoryear` class option)
+\bibliographystyle{elsarticle-num}
+
+%% Name of the target journal (shown in the running head of the
+%% preprint layout; harmless to leave as-is for other layouts).
+\journal{Journal Name}
+
+\begin{document}
+
+\input{sections/00_frontmatter}
+
+%\linenumbers                         % uncomment together with \usepackage{lineno} above
+
+\input{sections/01_introduction}
+\input{sections/02_methods}
+\input{sections/03_results}
+\input{sections/04_discussion}
+\input{sections/05_conclusion}
+\input{sections/06_acknowledgment}
+\input{sections/07_appendix}
+
+\bibliography{references}
+
+\end{document}

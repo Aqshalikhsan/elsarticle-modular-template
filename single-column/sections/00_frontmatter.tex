@@ -1,0 +1,56 @@
+% !TEX root = ../main.tex
+%% ============================================================
+%% Title, authors, affiliations, abstract, highlights, keywords.
+%% ============================================================
+\begin{frontmatter}
+
+%% --- Title ---------------------------------------------------
+%% Use \tnoteref/\tnotetext for a title footnote if needed:
+%%   \title{Title\tnoteref{t1}}
+%%   \tnotetext[t1]{Footnote text.}
+\title{Paper Title Goes Here}
+
+%% --- Authors & affiliations -----------------------------------
+%% \author[label]{Name\corref{cor1}\fnref{fn1}}
+%% \corref  -> marks the corresponding author (see \cortext below)
+%% \fnref   -> links to an author footnote (see \fntext below)
+%% Repeat \author for each person; use matching [label] + \affiliation[label]
+%% when authors share, or come from different, affiliations.
+\author[label1]{First Author\corref{cor1}}
+\ead{first.author@example.com}
+\author[label2]{Second Author}
+\ead{second.author@example.com}
+
+\cortext[cor1]{Corresponding author.}
+
+\affiliation[label1]{organization={Department, University},
+            addressline={Street Address},
+            city={City},
+            postcode={00000},
+            state={State},
+            country={Country}}
+
+\affiliation[label2]{organization={Department, Other University},
+            addressline={Street Address},
+            city={City},
+            postcode={00000},
+            state={State},
+            country={Country}}
+
+%% --- Abstract --------------------------------------------------
+\begin{abstract}
+Abstract text goes here.
+\end{abstract}
+
+%% --- Research highlights (optional; delete if not required) -----
+\begin{highlights}
+\item Research highlight 1.
+\item Research highlight 2.
+\end{highlights}
+
+%% --- Keywords ----------------------------------------------------
+\begin{keyword}
+keyword one \sep keyword two \sep keyword three
+\end{keyword}
+
+\end{frontmatter}
